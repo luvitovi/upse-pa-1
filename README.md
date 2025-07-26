@@ -3,8 +3,7 @@
 Práctica de Programacion Avanzada 1 - UPSE
 
 
-Luis Torres
-
+Paula Valentina Baque Alarcon 
 
 # Cómo ejecutar este proyecto
 
