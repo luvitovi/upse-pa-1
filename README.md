@@ -3,12 +3,11 @@
 Práctica de Programacion Avanzada 1 - UPSE
 
 
-Luis Torres
+Paula Baque
 
-
-# Cómo ejecutar este proyecto
-
-Para ejecutar este proyecto, sigue estos pasos:
-1. Asegúrate de tener instalado Python 3.x en tu sistema.
-2. Descarga o clona este repositorio en tu máquina local.
-
+Como Ejecutar el proyecto:
+1. Clonar el repositorio:
+  ```bash
+   git clone <repository-url>
+   cd <repository-directory>
+   ```
