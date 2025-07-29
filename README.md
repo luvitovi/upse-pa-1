@@ -1,4 +1,4 @@
-# practica1
+# Proyecto de Programacion Avanzada 1 - Version A
 practica 1
 
 
